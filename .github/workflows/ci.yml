@@ -25,6 +25,8 @@ jobs:
           pip install pytest pandas psycopg[binary] pydantic kafka-python
 
       - name: Run unit tests
+        env:
+          PYTHONPATH: .
         run: pytest -m "not integration" -v
 
   integration-postgres:
@@ -72,5 +74,6 @@ jobs:
 
       - name: Run integration tests against PostgreSQL
         env:
+          PYTHONPATH: .
           POSTGRES_DSN: postgresql://pipeline_user:pipeline_password@localhost:5432/streaming_db
         run: pytest -m integration -v
