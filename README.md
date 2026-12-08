@@ -1,6 +1,6 @@
 # Fault-Tolerant Kafka-to-PostgreSQL Streaming Pipeline (`M2026200631`)
 
-Data Engineering course project (`M2026200631`) implementing a fault-tolerant streaming pipeline in **Python 3.12** with **Kafka** and **PostgreSQL** in Docker, using **60-second tumbling windows**, **30-second allowed lateness**, **Pandas** reconciliation, and **throughput measurement**.
+Data Engineering course project (`M2026200631`) implementing a fault-tolerant streaming pipeline in **Python 3.12** with **Kafka** and **PostgreSQL** in Docker, using **60-second tumbling windows**, **30-second allowed lateness**, **Pandas** reconciliation, and **throughput measurement**. See [`DESIGN.md`](DESIGN.md) for full architecture and failure-handling details.
 
 ## Architecture Overview
 
@@ -11,5 +11,6 @@ Data Engineering course project (`M2026200631`) implementing a fault-tolerant st
 ## Running Locally (PowerShell / Windows)
 
 1. Start Kafka and PostgreSQL via Docker Compose:
+
    ```powershell
    docker compose up -d
